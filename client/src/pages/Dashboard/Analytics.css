@@ -1,0 +1,133 @@
+/* Analytics.css */
+.analytics-container {
+  padding: 90px 20px 24px; /* leave room for fixed header if any */
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #111827;
+}
+
+.analytics-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+/* KPI Cards */
+
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.kpi-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(9,30,66,0.04);
+}
+
+.kpi-label {
+  font-size: 12px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* .kpi-card .kpi-label { display:none; } if you want less clutter - optional */
+
+/* Positive / negative value accent */
+.kpi-card.positive { border-left: 4px solid #10b981; }
+.kpi-card.negative { border-left: 4px solid #ef4444; }
+
+/* Charts grid */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #eef2f7;
+  box-shadow: 0 6px 18px rgba(9,30,66,0.04);
+  min-height: 320px;
+}
+
+.chart-card.wide { grid-column: span 2; min-height: 380px; }
+
+.chart-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #212b36;
+}
+
+.no-data {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:220px;
+  color:#6b7280;
+  font-style:italic;
+}
+
+/* Debug area */
+.debug-area {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.analytics-loading,
+.analytics-error {
+  padding: 40px;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 960px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+  .chart-card.wide { grid-column: span 1; }
+}
+.blood-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.blood-table th,
+.blood-table td {
+  padding: 12px 16px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.blood-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #111827;
+}
+
+.blood-table tr:last-child td {
+  border-bottom: none;
+}

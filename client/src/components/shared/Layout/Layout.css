@@ -1,0 +1,14 @@
+/* Layout.css */
+.layout-container {
+  display: flex;
+  margin-top: 60px; /* leave space for fixed header */
+}
+
+.main-content {
+  margin-left: 220px; /* width of sidebar */
+  padding: 20px;
+  flex: 1;
+  background: #fafafa;
+  min-height: calc(100vh - 60px);
+  overflow-x: hidden;
+}

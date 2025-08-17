@@ -1,0 +1,81 @@
+.admin-home-container {
+    padding: 40px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  /* Hero Section */
+  .admin-hero {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  
+  .admin-title {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #b30000; /* Blood red */
+    margin-bottom: 10px;
+  }
+  
+  .admin-subtitle {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  /* Project Intro */
+  .project-intro {
+    margin-bottom: 50px;
+    background: #fff5f5;
+    padding: 20px;
+    border-left: 5px solid #b30000;
+    border-radius: 8px;
+  }
+  
+  .project-intro h2 {
+    margin-bottom: 10px;
+    color: #b30000;
+  }
+  
+  /* Features Grid */
+  .features {
+    margin-top: 30px;
+  }
+  
+  .features h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    color: #b30000;
+  }
+  
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+  
+  .feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .feature-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+    color: #b30000;
+  }
+.sign {
+  text-align: left;
+  margin-left: 0; /* Ensures it's flush left */
+}

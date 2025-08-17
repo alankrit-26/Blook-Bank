@@ -1,0 +1,139 @@
+/* Background for form page */
+.form-bg {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #ff4b2b, #ff416c);
+    padding: 20px;
+  }
+  
+  /* Wrapper box for the form */
+  .form-wrapper {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 450px;
+    animation: fadeIn 0.4s ease-in-out;
+  }
+  
+  /* Title */
+  .form-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  /* Divider line */
+  .form-divider {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin-bottom: 20px;
+  }
+  
+  /* Role selection (radio buttons) */
+  .role-selection {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .role-option {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #444;
+  }
+  
+  .role-option input {
+    accent-color: #ff416c;
+  }
+  
+  /* Input fields */
+  .custom-form label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    font-size: 14px;
+  }
+  
+  .custom-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s;
+  }
+  
+  .custom-form input:focus {
+    border-color: #ff416c;
+    box-shadow: 0 0 0 2px rgba(255, 65, 108, 0.15);
+  }
+  
+  /* Footer section */
+  .form-footer {
+    margin-top: 15px;
+    text-align: center;
+  }
+  
+  .form-switch {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  
+  .form-switch a {
+    color: #ff416c;
+    text-decoration: none;
+  }
+  
+  .form-switch a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Submit button */
+  .form-submit {
+    width: 100%;
+    background: #ff416c;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .form-submit:hover {
+    background: #e63e63;
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Mobile responsive */
+  @media (max-width: 500px) {
+    .form-wrapper {
+      padding: 20px;
+    }
+  
+    .role-selection {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+  
